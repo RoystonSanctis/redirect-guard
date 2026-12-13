@@ -1,0 +1,12 @@
+{
+  "name": "redirect-guard",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Playwright-based runtime security auditor for detecting cloaked redirects, open-redirect parameters, and unauthorized third-party script injections.",
+  "scripts": {
+    "audit": "node redirect-guard.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
